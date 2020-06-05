@@ -1,0 +1,17 @@
+*,
+::after,
+::before {
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a:not(.c1-keep_default) {
+  color: inherit;
+}
+a:not(.c2-keep_default) {
+  text-decoration: none;
+}
